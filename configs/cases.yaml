@@ -1,0 +1,23 @@
+cases:
+  case1:
+    crop:
+    - 600
+    - 850
+    - 1000
+    - 1150
+    description: 純文字頁柔和陰影
+  case2:
+    crop:
+    - 500
+    - 1400
+    - 900
+    - 1700
+    description: 含彩色示意圖的頁面
+  case3:
+    crop:
+    - 400
+    - 1450
+    - 800
+    - 1750
+    description: 硬邊陰影橫跨字跡
+shadow_map_case: case1

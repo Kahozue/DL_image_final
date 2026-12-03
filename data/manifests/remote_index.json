@@ -1,0 +1,51 @@
+{
+  "complete": true,
+  "source_folder_id": "1nS-p9qKCsFjOFyzq5q2m-Dq-PJVmLfNc",
+  "generated_at": "2026-11-26T12:55:50.648411+08:00",
+  "index_sha256": "1a8542c331a37e737586fdf9ad756f57d025866aed9b58914642429dd054893b",
+  "folders": [
+    {
+      "split": "train",
+      "kind": "img",
+      "folder_id": "1hY-JCrXbVk9Bf82z-b9utqePSOiiCJzN",
+      "count": 4371,
+      "identical_independent_listings": 2
+    },
+    {
+      "split": "train",
+      "kind": "gt",
+      "folder_id": "1LexUO0_bXBOea0Hjiw3tz2VNoo7Og57S",
+      "count": 4371,
+      "identical_independent_listings": 2
+    },
+    {
+      "split": "train",
+      "kind": "back_gt",
+      "folder_id": "1Tmd6xm9C5frlYinzdzw7RM_r3TUt2cKq",
+      "count": 4379,
+      "identical_independent_listings": 2
+    },
+    {
+      "split": "test",
+      "kind": "img",
+      "folder_id": "1Wf2tQOrIqJ8czuMXHQS3N1cFYaC5Myre",
+      "count": 545,
+      "identical_independent_listings": 2
+    },
+    {
+      "split": "test",
+      "kind": "gt",
+      "folder_id": "1aVpPVQE3kAT7fHitYtg3i7ZfGUYQYO_1",
+      "count": 545,
+      "identical_independent_listings": 2
+    },
+    {
+      "split": "test",
+      "kind": "back_gt",
+      "folder_id": "1XE1as4oPLZGx2uRAORDlJtRIqwFaCwJY",
+      "count": 545,
+      "identical_independent_listings": 2
+    }
+  ],
+  "validation": "兩次獨立清單一致、HTML 完整結尾、全部 entry 解析、無分頁、規模核對"
+}

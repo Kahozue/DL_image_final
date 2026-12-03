@@ -1,0 +1,5 @@
+k_c: 9
+k_m: 61
+max_long_edge: 683
+reference_percentile: 90
+selection: validation_mean_psnr

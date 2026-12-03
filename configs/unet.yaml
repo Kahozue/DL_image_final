@@ -1,0 +1,17 @@
+encoder_name: resnet34
+encoder_weights: imagenet
+in_channels: 3
+classes: 3
+width: 342
+height: 256
+padded_width: 352
+batch_size: 16
+learning_rate: 0.0003
+epochs: 40
+seed: 0
+optimizer: Adam
+loss: L1
+augment_horizontal_flip: true
+augment_vertical_flip: true
+mixed_precision: true
+num_workers: 0

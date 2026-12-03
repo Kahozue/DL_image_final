@@ -1,0 +1,5 @@
+﻿method,description,n,mean_psnr_db,median_psnr_db,m3_gt_m2_count
+Original (M0),Unprocessed input,545,16.17,14.33,
+Classical (M1),Classical baseline: closing + median background division,545,22.62,22.98,
+Low-Res (M2),Deep learning baseline: U-Net correction at low resolution then upsample,545,26.96,27.04,
+Shadow-Map (M3),Proposed modification: upsample shadow map then divide original full-res image,545,31.19,31.47,518

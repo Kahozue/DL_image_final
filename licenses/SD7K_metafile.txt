@@ -1,0 +1,15 @@
+displayName: SD7K
+license:
+  - MIT
+taskTypes:
+  - Shadow Removal
+mediaTypes:
+  - Image
+labelTypes:
+  - SemanticMask
+tags: []
+publisher:
+  - Department of Computer and Information Science, University of Macau
+publishDate: ''
+publishUrl: https://openxlab.org.cn/datasets/lkljty/ShadowDocument7K
+paperUrl: https://arxiv.org/abs/2308.14221

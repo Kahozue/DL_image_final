@@ -1,0 +1,16 @@
+data/rdd/
+runs/
+dist/
+demo_out*/
+eval_out*/
+eval_test/
+eval_val/
+*.pt
+*.part
+__pycache__/
+.venv/
+.pytest_cache/
+.tmp/
+.idea/
+.DS_Store
+*.egg-info/
